@@ -1,0 +1,1 @@
+Hier alles Wichtige und Ideen zum Pretraining
